@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ST-Link: Debug Application",
+            "cwd": "${workspaceFolder}/app",
+            "executable": "${workspaceFolder}/app/firmware.elf",
+            "servertype": "stlink",
+            "serverpath": "C:\\ST\\STM32CubeIDE_1.14.0\\STM32CubeIDE\\plugins\\com.st.stm32cube.ide.mcu.externaltools.stlink-gdb-server.win32_2.1.100.202310302101\\tools\\bin\\ST-LINK_gdbserver.exe",
+            "request": "launch",
+            "type": "cortex-debug",
+            "device": "STM32F446RE",
+            "runToEntryPoint": "main",
+            "interface": "swd",
+            "preLaunchTask": "build_debug"
+        }
+    ]
+}   ``
